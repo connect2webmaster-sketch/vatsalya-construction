@@ -23,14 +23,14 @@ function Header() {
 
             <a href="mailto:info@vatsalyaconstruction.in" className="top-info">
               <span className="top-icon">✉</span>
-              info@vatsalyaconstruction.in
+              info@vatsalyaconstruction.com
             </a>
           </div>
 
           <div className="top-bar-right">
-            <a href="tel:+919336612345" className="top-info">
+            <a href="tel:+919935029320" className="top-info">
               <span className="top-icon">☎</span>
-              +91 93366 12345
+              +91 99350 29320
             </a>
 
             <div className="header-socials">

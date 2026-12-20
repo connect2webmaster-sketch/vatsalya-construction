@@ -28,9 +28,9 @@ function ContactCTA() {
         </Link>
 
         {/* Phone Number */}
-        <a href="tel:+919336612345" className="contact-cta-phone">
+        <a href="tel:+919935029320" className="contact-cta-phone">
           <span className="contact-cta-phone-icon">☎</span>
-          <span>+91 93366 12345</span>
+          <span>+91 99350 29320</span>
         </a>
 
       </div>

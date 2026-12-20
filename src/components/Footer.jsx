@@ -79,7 +79,7 @@ function Footer() {
 
           <div className="footer-contact-item">
             <span className="footer-contact-icon">☎</span>
-            <a href="tel:+919336612345">+91 93366 12345</a>
+            <a href="tel:+919935029320">+91 99350 29320</a>
           </div>
 
           <div className="footer-contact-item">
@@ -113,6 +113,19 @@ function Footer() {
           </div>
 
         </div>
+
+        {/* Website Credit */}
+        <div className="footer-credit">
+          Digital Presence By -{' '}
+          <a
+            href="https://clickiconic.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ClickIconic Web Consultant
+          </a>
+        </div>
+
       </div>
 
     </footer>

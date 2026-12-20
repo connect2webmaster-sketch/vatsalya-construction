@@ -2814,3 +2814,29 @@ h2 {
     gap: 17px;
   }
 }
+
+/* ClickIconic Website Credit */
+
+.footer-credit {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 15px 10px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  color: #c4cfdd;
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.footer-credit a {
+  color: #ffad39;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-credit a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
