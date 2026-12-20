@@ -1,49 +1,55 @@
 
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import headerLogo from '../assets/images/Header-logo.png'
+import { NavLink, Link } from 'react-router-dom'
+import logo from '../assets/images/Header-logo.png'
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
 
+  const closeMenu = () => setMenuOpen(false)
+
   return (
     <header className="site-header">
 
-      {/* TOP BAR */}
-      <div className="header-topbar">
-        <div className="header-container topbar-inner">
+      {/* Top Information Bar */}
+      <div className="top-bar">
+        <div className="top-bar-container">
 
-          <div className="topbar-contact">
-            <a href="tel:+919876543210">
-              <span>☎</span> +91 98765 43210
-            </a>
-
-            <a href="mailto:info@vatsalyaconstruction.com">
-              <span>✉</span> info@vatsalyaconstruction.com
-            </a>
-
-            <span className="topbar-location">
-              <span>📍</span> Varanasi, Uttar Pradesh
+          <div className="top-bar-left">
+            <span className="top-info">
+              <span className="top-icon">📍</span>
+              Varanasi, Uttar Pradesh
             </span>
+
+            <a href="mailto:info@vatsalyaconstruction.in" className="top-info">
+              <span className="top-icon">✉</span>
+              info@vatsalyaconstruction.in
+            </a>
           </div>
 
-          <div className="topbar-social">
-            <span>Follow Us:</span>
+          <div className="top-bar-right">
+            <a href="tel:+919336612345" className="top-info">
+              <span className="top-icon">☎</span>
+              +91 93366 12345
+            </a>
 
-            <a href="#" aria-label="Facebook">f</a>
-            <a href="#" aria-label="YouTube">▶</a>
-            <a href="#" aria-label="LinkedIn">in</a>
+            <div className="header-socials">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">◎</a>
+              <a href="#" aria-label="YouTube">▶</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+            </div>
           </div>
 
         </div>
       </div>
 
-      {/* MAIN NAVIGATION */}
-      <div className="header-main">
-        <div className="header-container navbar-inner">
+      {/* Main Navigation */}
+      <div className="main-header">
+        <div className="header-container">
 
-          <Link to="/" className="header-logo">
-            <img src={headerLogo} alt="Vatsalya Construction" />
+          <Link to="/" className="header-logo" onClick={closeMenu}>
+            <img src={logo} alt="Vatsalya Construction" />
           </Link>
 
           <button
@@ -52,68 +58,74 @@ function Header() {
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
           >
-            {menuOpen ? '✕' : '☰'}
+            <span></span>
+            <span></span>
+            <span></span>
           </button>
 
-          <nav className={`main-navigation ${menuOpen ? 'menu-open' : ''}`}>
+          <nav className={`nav-menu ${menuOpen ? 'active' : ''}`}>
 
-            <Link to="/" className="nav-link active"
-              onClick={() => setMenuOpen(false)}>
+            <NavLink to="/" end onClick={closeMenu}>
               Home
-            </Link>
+            </NavLink>
 
-            <Link to="/about-us" className="nav-link"
-              onClick={() => setMenuOpen(false)}>
+            <NavLink to="/about" onClick={closeMenu}>
               About Us
-            </Link>
+            </NavLink>
 
             <div className="nav-dropdown">
-              <Link to="/services" className="nav-link">
+              <NavLink to="/our-services" onClick={closeMenu}>
                 Our Services <span className="dropdown-arrow">⌄</span>
-              </Link>
+              </NavLink>
 
               <div className="dropdown-menu">
-                <Link to="/services/residential">Residential Construction</Link>
-                <Link to="/services/commercial">Commercial Construction</Link>
-                <Link to="/services/renovation">Renovation</Link>
+                <Link to="/residential-construction" onClick={closeMenu}>
+                  Residential Construction
+                </Link>
+                <Link to="/commercial-construction" onClick={closeMenu}>
+                  Commercial Construction
+                </Link>
+                <Link to="/renovation-remodeling" onClick={closeMenu}>
+                  Renovation & Remodeling
+                </Link>
+                <Link to="/custom-home-design" onClick={closeMenu}>
+                  Custom Home Design
+                </Link>
               </div>
             </div>
 
             <div className="nav-dropdown">
-              <Link to="/projects" className="nav-link">
+              <NavLink to="/our-projects" onClick={closeMenu}>
                 Our Projects <span className="dropdown-arrow">⌄</span>
-              </Link>
+              </NavLink>
 
               <div className="dropdown-menu">
-                <Link to="/projects/residential">Residential Projects</Link>
-                <Link to="/projects/commercial">Commercial Projects</Link>
+                <Link to="/residential-projects" onClick={closeMenu}>
+                  Residential Projects
+                </Link>
+                <Link to="/commercial-projects" onClick={closeMenu}>
+                  Commercial Projects
+                </Link>
               </div>
             </div>
 
-            <Link to="/testimonials" className="nav-link"
-              onClick={() => setMenuOpen(false)}>
-              Testimonials
-            </Link>
+            <NavLink to="/why-choose-us" onClick={closeMenu}>
+              Why Choose Us
+            </NavLink>
 
-            <Link to="/blog" className="nav-link"
-              onClick={() => setMenuOpen(false)}>
-              Blog
-            </Link>
-
-            <Link to="/contact-us" className="nav-link"
-              onClick={() => setMenuOpen(false)}>
+            <NavLink to="/contact" onClick={closeMenu}>
               Contact Us
-            </Link>
+            </NavLink>
 
-            <Link
-              to="/contact-us"
-              className="header-quote-btn"
-              onClick={() => setMenuOpen(false)}
-            >
-              Get a Quote <span>→</span>
+            <Link to="/contact" className="mobile-quote-btn" onClick={closeMenu}>
+              Get Free Quote →
             </Link>
 
           </nav>
+
+          <Link to="/contact" className="header-quote-btn">
+            Get Free Quote <span>→</span>
+          </Link>
 
         </div>
       </div>

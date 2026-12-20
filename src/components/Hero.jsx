@@ -1,81 +1,97 @@
 
-import '../App.css'
 import heroBg from '../assets/images/hero-bg.png'
 
 function Hero() {
   return (
-    <section
-      className="hero-section"
-      style={{
-        backgroundImage: `url(${heroBg})`,
-      }}
-    >
+    <section className="hero-section">
 
-      <div className="hero-container">
+      {/* Hero Background */}
+      <div
+        className="hero-banner"
+        style={{ backgroundImage: `url(${heroBg})` }}
+      >
+        <div className="hero-overlay"></div>
 
-        <div className="hero-content">
+        <div className="hero-container">
 
-          <span className="hero-eyebrow">
-            Vatsalya Construction
-          </span>
+          <div className="hero-content">
 
-          <div className="hero-eyebrow-line"></div>
+            <div className="hero-label">
+              <span></span>
+              VATASLYA CONSTRUCTION
+              <span></span>
+            </div>
 
-          <h1>
-            Turning Your Dreams
-            <br />
-            Into <span>Reality</span>
-          </h1>
+            <h1>
+              Building Dreams
+              <br />
+              <span>in Varanasi</span>
+            </h1>
 
-          <p className="hero-description">
-            Quality Construction&nbsp; | &nbsp;Modern Design&nbsp; | &nbsp;Long-Lasting Value
-          </p>
+            <p>
+              From modern homes to commercial spaces,
+              <br className="desktop-break" />
+              we build with quality, trust and innovation.
+            </p>
 
-          <div className="hero-actions">
+            <div className="hero-buttons">
 
-            <a href="/projects" className="hero-primary-btn">
-              Explore Our Work <span>→</span>
-            </a>
+              <a href="#projects" className="hero-primary-btn">
+                Explore Our Projects <span>→</span>
+              </a>
+
+              <a href="#about" className="hero-secondary-btn">
+                <span className="play-icon">▶</span>
+                Watch Our Story
+              </a>
+
+            </div>
 
           </div>
 
         </div>
-
       </div>
 
-      {/* Bottom curved design */}
+      {/* Features Strip */}
+      <div className="hero-features-wrapper">
+        <div className="hero-features">
 
-      <div className="hero-bottom-curves" aria-hidden="true">
+          <div className="hero-feature">
+            <span className="feature-icon">⌂</span>
+            <div>
+              <h3>Premium Quality</h3>
+              <p>Construction</p>
+            </div>
+          </div>
 
-        <svg
-          viewBox="0 0 1440 160"
-          preserveAspectRatio="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
+          <div className="feature-divider"></div>
 
-          {/* Orange sweeping curve */}
+          <div className="hero-feature">
+            <span className="feature-icon">🤝</span>
+            <div>
+              <h3>On-Time Delivery</h3>
+            </div>
+          </div>
 
-          <path
-            d="M0 0 C145 85 300 125 490 140 C555 145 610 145 660 145 L660 160 L0 160 Z"
-            fill="#F4770B"
-          />
+          <div className="feature-divider"></div>
 
-          {/* Navy blue curve */}
+          <div className="hero-feature">
+            <span className="feature-icon">◆</span>
+            <div>
+              <h3>Transparent Pricing</h3>
+            </div>
+          </div>
 
-          <path
-            d="M0 42 C135 115 275 145 440 155 L440 160 L0 160 Z"
-            fill="#073A70"
-          />
+          <div className="feature-divider"></div>
 
-          {/* White flowing bottom wave */}
+          <div className="hero-feature">
+            <span className="feature-icon">♧</span>
+            <div>
+              <h3>Dedicated Support</h3>
+            </div>
+          </div>
 
-          <path
-            d="M490 140 C720 153 950 145 1130 120 C1250 103 1350 100 1440 105 L1440 160 L490 160 Z"
-            fill="#FFFFFF"
-          />
-
-        </svg>
-
+        </div>
       </div>
 
     </section>
