@@ -2840,3 +2840,63 @@ h2 {
   color: #ffffff;
   text-decoration: underline;
 }
+
+/* =================================
+   FLOATING WHATSAPP BUTTON
+================================= */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 21px;
+  background: #25D366;
+  color: #ffffff;
+
+  border-radius: 50px;
+  text-decoration: none;
+
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.22);
+
+  transition: all 0.3s ease;
+}
+
+.floating-whatsapp svg {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+.floating-whatsapp:hover {
+  background: #1ebe5d;
+  color: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .floating-whatsapp {
+    right: 15px;
+    bottom: 18px;
+    padding: 12px 16px;
+    font-size: 12px;
+    gap: 7px;
+  }
+
+  .floating-whatsapp svg {
+    width: 22px;
+    height: 22px;
+  }
+}
